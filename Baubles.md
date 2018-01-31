@@ -25,4 +25,8 @@ I wrote down this piece of code, half from Botania, half from the Forge forum be
 > 	deobfCompile "com.azanor.baubles:Baubles:1.12-1.5.2"
 > }
 
-After adding this, I runned ``\gradle decomSetupWorkspace eclipse`` and there you have! 
+After adding this, I ran ``\gradle decomSetupWorkspace eclipse`` and there you have! 
+
+But Lena, my eclipse is crying rivers! It says some shit about nesting folders!!! 
+Ok, select all the src folders that suddenly appear in your project. Right click. Build Path. Delete from Build Path. F5. 
+Some people want to change the POM because it has something to do with the sourcedirectory, but just deleting from build path worked for me. 
