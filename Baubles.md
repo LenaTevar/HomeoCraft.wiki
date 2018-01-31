@@ -7,6 +7,22 @@
 
 > You probably need to refresh your IDE project. I think the way to do this for Eclipse is by re-running the eclipse Gradle task.
 
+# What I did
+I wrote down this piece of code, half from Botania, half from the Forge forum because using the forum thing, doesn't work out. I'm not even sure if both repositories are needed or they are something that botania needs. I will try with my other mod with only "thiakil" repository and if it works, I will change this part. 
 
-***
+``repositories {
+    mavenCentral()
+    maven {
+        name = "thiakil"
+        url = "http://maven.thiakil.com"
+    }
+    maven {
+        url "http://dvs1.progwml6.com/files/maven"
+    }
+}
 
+dependencies {
+	deobfCompile "com.azanor.baubles:Baubles:1.12-1.5.2"
+}``
+
+After adding this, I runned ``\gradle decomSetupWorkspace eclipse`` and there you have! 
