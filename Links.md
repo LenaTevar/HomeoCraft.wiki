@@ -1,4 +1,7 @@
 # Usefull Links
+
+I will upload all the links that I used during my learning about modding minecraft.
+
 ## Tutorials
 * [Harry's tech tutorials](https://www.youtube.com/channel/UCUAawSqNFBEj-bxguJyJL9g/videos)
 * [Loremaster tutorials](https://www.youtube.com/watch?v=pdzTukOnDbI)
